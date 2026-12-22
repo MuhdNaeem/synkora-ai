@@ -20,7 +20,7 @@ import {
 } from 'lucide-react'
 import PublicPageFrame from '@/components/public/PublicPageFrame'
 
-const GITHUB_REPO_URL = 'https://github.com/getsynkora/synkora-ai'
+const GITHUB_REPO_URL = 'https://github.com/MuhdNaeem'
 const CHROME_EXTENSION_URL = process.env.NEXT_PUBLIC_CHROME_EXTENSION_URL || `${GITHUB_REPO_URL}/tree/master/extension`
 const FLUTTER_PUB_URL = process.env.NEXT_PUBLIC_FLUTTER_PUB_URL || 'https://pub.dev/packages/synkora_chat'
 

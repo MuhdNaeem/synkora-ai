@@ -194,7 +194,7 @@ export default function AboutPage() {
                   Get Started Free
                 </Link>
                 <Link
-                  href="https://github.com/getsynkora/synkora-ai"
+                  href="https://github.com/MuhdNaeem"
                   target="_blank"
                   className="inline-flex items-center gap-2 rounded-full border border-white/16 bg-white/6 px-8 py-4 font-semibold text-white transition-colors hover:bg-white/10"
                 >

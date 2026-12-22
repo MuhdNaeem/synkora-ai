@@ -77,7 +77,7 @@ export default function ContactPage() {
                 </a>
 
                 <a
-                  href="https://github.com/getsynkora/synkora-ai/issues"
+                  href="https://github.com/MuhdNaeem"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-start gap-4 rounded-[1.25rem] border border-black/10 bg-white/60 p-4 shadow-soft transition-shadow hover:shadow-soft"

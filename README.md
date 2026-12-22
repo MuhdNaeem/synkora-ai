@@ -1,3 +1,5 @@
+> **Fork Attribution:** This repository is a customized fork of [getsynkora/synkora-ai](https://github.com/getsynkora/synkora-ai) (MIT License). Original `LICENSE` preserved. UI GitHub links and star-count fetches have been updated to point to [`MuhdNaeem`](https://github.com/MuhdNaeem).
+
 <div align="center">
 
 <img src="web/app/icon.svg" width="72" height="72" alt="Synkora logo">
@@ -28,6 +30,8 @@ Deploy agents to Slack, WhatsApp, Teams, Telegram, web widget, and REST API — 
 </div>
 
 ---
+
+> **Fork Attribution:** This repository is a customized fork of [getsynkora/synkora-ai](https://github.com/getsynkora/synkora-ai) (MIT License). Original `LICENSE` preserved. UI GitHub links and star-count fetches have been updated to point to [`MuhdNaeem`](https://github.com/MuhdNaeem).
 
 <div align="center">
   <img src="web/public/images/screenshot-hero.png" alt="Synkora — The AI agent platform your team actually owns" width="100%"/>
@@ -876,6 +880,8 @@ Synkora is actively maintained and in production use. We follow semantic version
 
 ---
 
+
+> **Fork Attribution:** This repository is a customized fork of [getsynkora/synkora-ai](https://github.com/getsynkora/synkora-ai) (MIT License). Original `LICENSE` preserved. UI GitHub links and star-count fetches have been updated to point to [`MuhdNaeem`](https://github.com/MuhdNaeem).
 
 <div align="center">
 

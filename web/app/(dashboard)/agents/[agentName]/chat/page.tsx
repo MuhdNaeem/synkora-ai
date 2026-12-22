@@ -155,7 +155,7 @@ export default function AdvancedChatPage() {
           links: [
             { label: 'Twitter', handle: '@synkora', url: 'https://twitter.com/synkora', icon: Twitter },
             { label: 'LinkedIn', handle: 'company/synkora', url: 'https://linkedin.com/company/synkora', icon: Linkedin },
-            { label: 'GitHub', handle: '@getsynkora/synkora-ai', url: 'https://github.com/getsynkora/synkora-ai', icon: Github },
+            { label: 'GitHub', handle: '@MuhdNaeem', url: 'https://github.com/MuhdNaeem', icon: Github },
             { label: 'Email', handle: 'hello@synkora.ai', url: 'mailto:hello@synkora.ai', icon: Mail }
           ]
         }

@@ -123,7 +123,7 @@ export default function Footer() {
             <h4 className="mb-4 text-sm font-semibold text-paper">Connect</h4>
             <div className="flex items-center gap-3">
               <Link
-                href="https://github.com/getsynkora/synkora-ai"
+                href="https://github.com/MuhdNaeem"
                 target="_blank"
                 className="flex h-9 w-9 items-center justify-center rounded-full bg-white/8 transition-colors hover:bg-white/14"
                 aria-label="GitHub"

@@ -12,20 +12,8 @@ import { ShieldCheck, Lock, Users, UserCheck, Server, FileSearch, KeyRound, Fing
 
 const COMING_SOON = process.env.NEXT_PUBLIC_COMING_SOON === 'true'
 
-import { formatStars } from '@/lib/utils/formatStars'
-
 async function getGitHubStars(): Promise<number | null> {
-  try {
-    const res = await fetch('https://api.github.com/repos/getsynkora/synkora-ai', {
-      next: { revalidate: 3600 },
-      headers: { Accept: 'application/vnd.github+json' },
-    })
-    if (!res.ok) return null
-    const data = await res.json()
-    return data.stargazers_count ?? null
-  } catch {
-    return null
-  }
+  return null
 }
 
 const integrations = [
@@ -109,15 +97,15 @@ export default async function LandingPage() {
               </div>
             ))}
             <a
-              href="https://github.com/getsynkora/synkora-ai"
+              href="https://github.com/MuhdNaeem"
               target="_blank"
               rel="noopener noreferrer"
               className="rv group py-[30px] pr-8 lg:border-l lg:border-line lg:pl-8"
               style={{ '--d': '0.32s' } as React.CSSProperties}
             >
-              <b className="font-display text-3xl tracking-[-0.03em]">{stars !== null ? formatStars(stars) : 'GitHub'}</b>
+              <b className="font-display text-3xl tracking-[-0.03em]">GitHub</b>
               <p className="mt-2.5 text-[15.5px] text-ink-soft underline decoration-lime decoration-2 underline-offset-4 group-hover:text-ink">
-                Stars on GitHub
+                View on GitHub
               </p>
             </a>
           </div>
@@ -211,7 +199,7 @@ export default async function LandingPage() {
                 Self-host docs
               </a>
               <a
-                href="https://github.com/getsynkora/synkora-ai"
+                href="https://github.com/MuhdNaeem"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-full border border-taupe px-[18px] py-2.5 text-sm font-semibold transition-colors hover:bg-sand"
@@ -222,7 +210,7 @@ export default async function LandingPage() {
           </div>
           <pre className="rv m-0 overflow-x-auto rounded-2xl bg-ink p-6 font-mono text-[13px] leading-[1.7] text-leaf-wash" style={{ '--d': '0.1s' } as React.CSSProperties}>
             <code>{`# Clone the repository
-git clone https://github.com/getsynkora/synkora-ai
+git clone https://github.com/MuhdNaeem/synkora-ai
 cd synkora-ai
 
 # Copy the environment file and start
